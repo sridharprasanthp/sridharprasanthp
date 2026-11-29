@@ -24,7 +24,7 @@ I am a Technical Lead with 4+ years of experience building **SaaS, CRM, real est
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=42&section=header&text=Tech Stack&fontSize=20&fontColor=FFFFFF&fontAlignY=55" width="100%" alt="Tech Stack"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=42&section=header&text=Tech%20Stack&fontSize=20&fontColor=FFFFFF&fontAlignY=55" width="100%" alt="Tech Stack"/>
 
 <br>
 
@@ -73,7 +73,7 @@ I am a Technical Lead with 4+ years of experience building **SaaS, CRM, real est
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=42&section=header&text=Education & Certification&fontSize=20&fontColor=FFFFFF&fontAlignY=55" width="100%" alt="Education & Certification"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=42&section=header&text=Education%20%26%20Certification&fontSize=20&fontColor=FFFFFF&fontAlignY=55" width="100%" alt="Education & Certification"/>
 
 <br>
 
